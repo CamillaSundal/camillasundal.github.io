@@ -1,0 +1,62 @@
+/* Editorial project storytelling for the marketer and case insights. */
+.editorial-showcase{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);align-items:center;gap:clamp(30px,6vw,95px);padding:clamp(55px,8vw,115px) var(--gutter);margin-inline:calc(-1 * var(--gutter));overflow:hidden}
+.showcase-copy h2{font-size:clamp(43px,5.8vw,90px);line-height:.97;letter-spacing:-.065em;margin:0 0 26px}
+.showcase-copy p{max-width:39ch;font-size:clamp(16px,1.45vw,21px);line-height:1.6;margin-bottom:24px}
+.showcase-links{display:flex;flex-wrap:wrap;gap:16px 24px}
+.social-showcase{background:#f4e8eb}
+.social-stage{position:relative;min-width:0;padding:12px 0 0}
+.phone-cluster{position:relative;display:flex;align-items:center;justify-content:center;gap:0;min-height:clamp(240px,35vw,510px);padding:15px 0 12%}
+.editorial-phone{position:relative;display:flex;align-items:center;justify-content:center;width:32%;aspect-ratio:10/19;border:clamp(4px,.55vw,8px) solid #202020;border-radius:clamp(15px,2vw,30px);background:#e4e7db;padding:20% 0 0;overflow:hidden;box-shadow:0 18px 32px #280b1924;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .4s;flex-shrink:0}
+.editorial-phone img{width:100%;height:auto;object-fit:contain;margin-top:-38%}
+.phone-notch{position:absolute;top:5px;left:50%;transform:translateX(-50%);width:36%;height:7px;border-radius:10px;background:#202020;z-index:2}
+.phone-left{transform:translate(8%,7%) rotate(-10deg);z-index:1}
+.phone-main{transform:translateY(-5%);z-index:3;background:#e4e8df}
+.phone-right{transform:translate(-8%,8%) rotate(10deg);z-index:2;background:#eaece6}
+.editorial-phone:hover,.editorial-phone:focus-visible{transform:translateY(-8%) rotate(0) scale(1.04);box-shadow:0 24px 38px #280b1938;z-index:5}
+.social-caption{font-size:14px;color:#685258;text-align:center;margin-top:8px}
+.digital-showcase{background:white;grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr)}
+.digital-stage{position:relative;padding:5% 0;min-width:0}
+.web-mockup{display:block;width:100%;background:white;border:1px solid #d8d7d6;border-radius:9px;overflow:hidden;box-shadow:0 22px 50px #1313131b;transition:transform .4s}
+.web-top{display:flex;align-items:center;gap:5px;padding:10px;background:#f4f3f3;border-bottom:1px solid #e3e3e3}
+.web-top span:not(.web-address){border-radius:50%;width:7px;height:7px;background:#bbb}
+.web-address{margin:auto;font-size:11px;color:#666}
+.research-sheet{display:block;width:42%;position:absolute;bottom:0;right:0;transform:rotate(5deg);background:#fff;border:7px solid #fff;box-shadow:0 12px 35px #30303028;transition:transform .4s}
+.research-sheet img{aspect-ratio:4/3;object-fit:contain}
+.web-mockup:hover,.web-mockup:focus-visible,.research-sheet:hover,.research-sheet:focus-visible{transform:translateY(-5px);z-index:3}
+.design-showcase{background:#e3e7dc}
+.design-stage{position:relative;isolation:isolate;min-width:0;aspect-ratio:1.16}
+.design-stage a{position:absolute;transition:transform .4s;box-shadow:0 18px 32px #272b2633}
+.design-stage img{display:block;object-fit:contain;background:white}
+.design-journal{width:44%;left:8%;top:0;transform:rotate(-8deg);z-index:3}
+.design-spread{width:62%;top:26%;right:0;transform:rotate(5deg);z-index:2}
+.design-prototype{width:47%;bottom:0;right:8%;transform:rotate(-3deg);z-index:4;border:6px solid white}
+.design-stage a:hover,.design-stage a:focus-visible{transform:rotate(0) translateY(-6px);z-index:6}
+.marketer-page .approach .qualities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,4vw,60px);margin-top:24px}
+.marketer-page .approach .quality{display:block;background:transparent;border-top:1px solid #c8c8c8;border-bottom:0;padding:20px 0}
+.marketer-page .approach .quality h3{font-size:clamp(36px,5vw,76px);margin:0 0 20px}
+.marketer-page .approach .quality p{font-size:16px;line-height:1.65;margin-bottom:12px;max-width:none}
+.osi-insights{margin-inline:calc(-1 * var(--gutter));padding:clamp(40px,7vw,90px) var(--gutter);background:#f2f4f7;scroll-margin-top:20px;color:#252d3c}
+.insights-header{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:35px}
+.insights-header h2{font-size:clamp(48px,7vw,100px);line-height:.9}.insights-header h2 em{color:#581d30}
+.insights-header p{max-width:44ch;margin:0}
+.insight-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid #bfc4cc;margin:24px 0 42px}
+.insight-metrics>div{padding:25px 20px;border-right:1px solid #bfc4cc}.insight-metrics>div:first-child{padding-left:0}.insight-metrics>div:last-child{border-right:none}
+.insight-metrics strong{display:block;font-size:clamp(36px,5.6vw,85px);font-weight:600;letter-spacing:-.08em;line-height:1.08}
+.insight-metrics span{display:block;font-size:17px;font-weight:600;margin:8px 0}.insight-metrics small{font-size:13px;color:#555f6f;line-height:1.4;display:block}
+.insight-detail{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,7vw,100px)}
+.insight-detail h3{font-size:clamp(22px,2.25vw,32px);margin-bottom:18px}
+.insight-bars>div{display:grid;grid-template-columns:1fr auto;gap:7px;margin-bottom:15px}
+.insight-bars i{grid-column:1/-1;background:#c9cfda;height:8px;position:relative}
+.insight-bars i:before{content:"";position:absolute;inset:0 auto 0 0;width:var(--bar);background:#581d30}
+.insight-note{font-size:13px;line-height:1.5;color:#555f6f;margin-top:15px}
+@media(max-width:760px){
+.editorial-showcase{grid-template-columns:1fr;padding-block:45px;gap:30px}
+.digital-showcase .showcase-copy{grid-row:1}.phone-cluster{min-height:0}
+.editorial-phone{width:30%;padding-top:20%;aspect-ratio:10/19}
+.marketer-page .approach .qualities{grid-template-columns:1fr;gap:10px}
+.insights-header,.insight-detail{grid-template-columns:1fr;gap:20px}
+.insight-metrics{grid-template-columns:1fr;margin-bottom:30px}.insight-metrics>div,.insight-metrics>div:first-child{padding:17px 0;border-right:0;border-bottom:1px solid #bfc4cc}.insight-metrics>div:last-child{border-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){.editorial-phone,.design-stage a,.web-mockup,.research-sheet{transition:none}}
+.editorial-phone{padding:0}
+.editorial-phone img{margin-top:0}

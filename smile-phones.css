@@ -1,0 +1,9 @@
+.case-smile .smile-phone-stage{gap:clamp(14px,2.5vw,35px);align-items:center;padding:8px 0}
+.case-smile .smile-phone-stage .zoom,.case-smile .smile-phone-carousel .zoom{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:10/19;width:100%;border:clamp(5px,.7vw,9px) solid #202020;border-radius:clamp(19px,2.5vw,38px);background:#e3e6d9;padding:12% 0;overflow:hidden;box-shadow:0 15px 30px #0004}
+.case-smile .smile-phone-stage .zoom::before,.case-smile .smile-phone-carousel .zoom::before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:34%;height:8px;border-radius:10px;background:#202020;z-index:2}
+.case-smile .smile-phone-stage .zoom img,.case-smile .smile-phone-carousel .zoom img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block}
+.case-smile .smile-phone-stage figure:first-child{transform:translateY(4%)}
+.case-smile .smile-phone-stage figure:last-child{transform:translateY(-4%)}
+.case-smile .smile-phone-carousel .slides{background:#edf0e7;gap:clamp(16px,4vw,60px);justify-content:center;padding:clamp(20px,4vw,54px)}
+.case-smile .smile-phone-carousel figure{flex:0 0 min(29%,290px);min-width:0}
+@media(max-width:700px){.case-smile .smile-phone-stage{padding:15px 0 20px}.case-smile .smile-phone-stage .zoom::before,.case-smile .smile-phone-carousel .zoom::before{height:5px;top:5px}.case-smile .smile-phone-carousel .slides{justify-content:flex-start;gap:15px}.case-smile .smile-phone-carousel figure{flex-basis:72%;max-width:260px}}

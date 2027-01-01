@@ -1,0 +1,67 @@
+.case-osi{--osi-accent:#9d1628;--osi-ink:#221c1c}
+.osi-year{margin-inline:calc(-1 * var(--gutter));padding:clamp(48px,7vw,100px) var(--gutter);background:#f4e9e9;color:var(--osi-ink);scroll-margin-top:25px}
+.osi-year-head,.osi-portfolio-head{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;gap:30px;margin-bottom:32px}
+.osi-year h2,.osi-portfolio h2,.osi-reflection h2{font-size:clamp(42px,6.8vw,96px);letter-spacing:-.065em;line-height:.98;margin:10px 0 0}
+.osi-year h2 em,.osi-portfolio h2 em,.osi-reflection h2 em{color:var(--osi-accent)}
+.osi-year-head p,.osi-portfolio-head p{max-width:42ch;margin:0;font-size:17px;line-height:1.65}
+.osi-year-hero{display:flex;align-items:end;justify-content:space-between;gap:24px;border-top:1px solid #bba8a8;padding:28px 0 34px}
+.osi-year-hero>strong{font-size:clamp(61px,12.9vw,190px);font-weight:500;letter-spacing:-.09em;line-height:.85;color:var(--osi-accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.osi-year-hero>div{padding-bottom:3px;display:grid;gap:6px;flex-shrink:0}
+.osi-year-hero span{font-size:21px}.osi-year-hero b{font-size:clamp(26px,3.5vw,50px);letter-spacing:-.06em;color:var(--osi-accent);line-height:1}.osi-year-hero small{font-size:13px;color:#65575a}
+.osi-year-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid #bba8a8}
+.osi-year-grid>div{padding:22px clamp(10px,2vw,30px);border-right:1px solid #bba8a8;display:grid;gap:6px;align-content:start}
+.osi-year-grid>div:first-child{padding-left:0}.osi-year-grid>div:last-child{border:0}
+.osi-year-grid strong{font-size:clamp(28px,4.25vw,65px);font-weight:500;letter-spacing:-.075em;line-height:1.03}
+.osi-year-grid span{font-size:15px;font-weight:600;overflow-wrap:anywhere}
+.osi-year-grid small{color:var(--osi-accent);font-size:14px;font-weight:600}
+.osi-source{font-size:13px!important;color:#65575a;line-height:1.5;margin:20px 0 0;max-width:100ch}
+.osi-portfolio{padding:clamp(45px,7vw,100px) 0;border-bottom:1px solid var(--line)}
+.osi-carousel-tools{display:flex;justify-content:flex-end;gap:8px;margin:0 0 12px}
+.osi-carousel-tools button{font:inherit;font-size:14px;border:1px solid #bdb7b5;background:#fff;border-radius:40px;padding:8px 19px;cursor:pointer;transition:background .2s}
+.osi-carousel-tools button:hover{background:#f4e9e9}.osi-carousel-tools button:disabled{opacity:.4;cursor:default}
+.osi-posts{display:flex;gap:clamp(14px,2vw,26px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:#b89a9d #f3efed;scrollbar-width:thin;padding:0 0 16px}
+.osi-post{flex:0 0 calc((100% - 2 * clamp(14px,2vw,26px))/3);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column}
+.osi-post-stage{background:#f2efeb;display:grid;place-items:center;min-height:260px;aspect-ratio: .80;overflow:hidden;padding:7%}
+.osi-post:nth-child(even) .osi-post-stage{background:#f2e4e5}
+.osi-device{width:68%;aspect-ratio:10/19;max-width:224px;border:7px solid #242222;border-radius:24px;background:white;box-shadow:0 15px 25px #33252228;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;transition:transform .35s}
+.osi-device-camera{position:absolute;width:31%;height:7px;top:5px;left:34.5%;border-radius:9px;background:#242222}
+.osi-device-brand{font-size:12px;font-weight:700;border-bottom:1px solid #e9e6e5;padding:11px 8px 6px;margin:0;letter-spacing:-.02em}
+.osi-image-crop{width:100%;aspect-ratio:var(--crop-ratio);position:relative;overflow:hidden}
+.osi-image-crop img{position:absolute;max-width:none;width:var(--img-width);height:auto;left:var(--img-left);top:var(--img-top);display:block}
+.osi-device-caption{font-size:11px;padding:8px;color:#554d4b}
+.osi-post:hover .osi-device{transform:translateY(-5px) rotate(-1deg)}
+.osi-post-body{padding:20px 0 8px;display:flex;flex-direction:column;flex:1}.osi-post-category{font-size:13px;color:var(--osi-accent);font-weight:600}
+.osi-post-body h3{font-size:clamp(23px,2.5vw,35px);letter-spacing:-.045em;line-height:1.12;margin:8px 0 15px;min-height:2.25em}
+.osi-post-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-block:1px solid #ddd4d1;padding:13px 0;margin-bottom:15px}
+.osi-post-metrics strong{display:block;font-size:clamp(24px,3vw,44px);letter-spacing:-.06em;line-height:1;font-weight:500;color:var(--osi-accent)}
+.osi-post-metrics span{display:block;font-size:13px;margin:6px 0 0}
+.osi-post-body p{font-size:16px;line-height:1.55;margin:0 0 12px}.osi-post-body small{display:block;color:#65575a;font-size:12px;line-height:1.5;margin-top:auto}
+.osi-reflection{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(25px,6vw,80px);align-items:center;padding:clamp(45px,7vw,90px) 0}
+.osi-reflection h2{font-size:clamp(38px,5.3vw,72px);margin-bottom:20px}.osi-reflection p{max-width:55ch;font-size:16px;line-height:1.65}
+.osi-audience{display:grid;gap:20px;background:#f4e9e9;padding:clamp(18px,3vw,36px)}
+.osi-audience>div{display:grid;gap:6px}.osi-audience strong{font-size:clamp(35px,5vw,63px);font-weight:500;letter-spacing:-.07em;color:var(--osi-accent);line-height:1}.osi-audience span{font-size:15px}
+.osi-audience i{height:7px;background:#e1d4d2;position:relative}.osi-audience i:before{content:"";position:absolute;inset:0 auto 0 0;width:var(--share);background:var(--osi-accent)}.osi-audience i.osi-split{background:#bda8a8}.osi-audience small{font-size:12px;color:#65575a;line-height:1.5}
+@media(max-width:1000px){.osi-year-hero>strong{font-size:clamp(60px,12vw,128px)}.osi-post{flex-basis:calc((100% - clamp(14px,2vw,26px))/2)}}
+@media(max-width:650px){.osi-year-head,.osi-portfolio-head,.osi-reflection{grid-template-columns:1fr;gap:18px}.osi-year-hero{display:grid;gap:18px}.osi-year-hero>strong{font-size:clamp(48px,13vw,88px)}.osi-year-hero>div{grid-template-columns:auto 1fr;align-items:center}.osi-year-hero small{grid-column:1/-1}.osi-year-grid{grid-template-columns:1fr 1fr}.osi-year-grid>div{padding:17px 10px!important;border:0;border-bottom:1px solid #bba8a8}.osi-year-grid>div:nth-child(odd){border-right:1px solid #bba8a8;padding-left:0!important}.osi-year-grid>div:nth-child(n+3){border-bottom:0}.osi-year-grid span{font-size:14px}.osi-post{flex-basis:83%}.osi-post-body h3{min-height:0}.osi-post-stage{min-height:0}}
+@media(prefers-reduced-motion:reduce){.osi-device{transition:none}}
+
+/* Original post artwork, displayed in full inside the phone frames. */
+.osi-device{justify-content:flex-start;padding-top:20px}
+.osi-device-brand{flex:none;padding-top:6px}
+.osi-original{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff}
+.osi-original img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.osi-device-caption{flex:none}
+
+/* Stories retain the original vertical artwork and sound-free motion. */
+.osi-story-stage{background:#f4e9e9;padding:clamp(16px,3vw,42px);overflow:hidden}
+.osi-story-track{display:flex;align-items:flex-start;gap:clamp(12px,1.7vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#b89a9d #f4e9e9;padding:8px 0 16px}
+.osi-story{margin:0;flex:0 0 calc((100% - 6 * clamp(12px,1.7vw,24px))/7);min-width:0;scroll-snap-align:start}
+.osi-story-phone{width:100%;aspect-ratio:9/16.3;border:5px solid #242222;border-radius:clamp(14px,1.6vw,24px);overflow:hidden;background:#171717;box-shadow:0 9px 16px #33252224;display:flex;align-items:center;justify-content:center}
+.osi-story-phone img,.osi-story-phone video{display:block;width:100%;height:100%;object-fit:contain}
+.osi-story figcaption{font-size:13px;line-height:1.4;margin-top:14px;color:#65575a}
+.osi-story-tools button[hidden]{display:none}
+@media(min-width:1301px){.osi-story-tools button[data-story-prev],.osi-story-tools button[data-story-next]{display:none}}
+@media(max-width:1050px){.osi-story{flex-basis:calc((100% - 2 * clamp(12px,1.7vw,24px))/3)}}
+@media(max-width:650px){.osi-story{flex-basis:48%}.osi-story-phone{border-width:4px}.osi-story figcaption{font-size:12px}.osi-story-tools button{padding:8px 12px;font-size:12px}.osi-story-stage{padding:14px 12px}}
+
+@media(min-width:1051px) and (max-width:1300px){.osi-story{flex-basis:calc((100% - 3 * clamp(12px,1.7vw,24px))/4)}}

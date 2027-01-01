@@ -1,0 +1,21 @@
+/* Combined homepage: keep both established galleries and their behaviour. */
+.combined-home{--edge:clamp(20px,3.5vw,64px)}
+.combined-home .life-hero{min-height:clamp(540px,calc(80svh - 82px),800px)}
+.combined-home .life-intro{padding-block:44px 68px}
+.combined-home .home-intro-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 24px}
+.combined-home .home-intro-links a:first-child{border:0;background:#151515;color:#fff;padding:11px 15px}
+.combined-home .home-intro-links a:first-child:hover{background:#454545}
+.combined-home .home-work-heading{padding:clamp(48px,7vw,108px) var(--edge) clamp(32px,4vw,54px);text-align:center}
+.combined-home .home-work-heading h2{font-size:clamp(44px,7.8vw,118px);font-weight:750;line-height:1;letter-spacing:-.075em}
+.combined-home .home-work-heading p{font-size:clamp(15px,1.45vw,20px);margin:19px 0 0;line-height:1.4}
+.combined-home .project-carousel{margin-bottom:clamp(45px,7vw,100px);animation:none}
+.combined-home .life-team{width:100%}
+.combined-home .top a[aria-current=location]{border-bottom:1px solid currentColor}
+@media(max-width:760px){
+ .combined-home{--edge:20px}
+ .combined-home .life-hero{min-height:0}
+ .combined-home .life-intro{padding-block:54px 58px}
+ .combined-home .home-intro-links{gap:0 18px}
+ .combined-home .home-work-heading{padding-block:46px 30px}
+}
+@media(prefers-reduced-motion:no-preference){html:has(.combined-home){scroll-behavior:smooth}}
